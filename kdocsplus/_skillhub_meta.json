@@ -1,0 +1,24 @@
+{
+  "name": "金山文档|WPS云文档",
+  "installedAt": 1798611527365,
+  "source": "marketplace",
+  "version": "2.9.6",
+  "skillId": "skill_2053082745828995072",
+  "pay_mode": 0,
+  "examples_zh": [
+    "帮我在云盘搜索叫「周报」的文件",
+    "读取这个金山文档分享链接的正文",
+    "新建一篇在线 Markdown，标题叫「会议纪要」"
+  ],
+  "examples_en": [
+    "Search my cloud drive for files named weekly report",
+    "Read the body text from this Kdocs share link",
+    "Create a new online Markdown note titled Meeting minutes"
+  ],
+  "description_zh": "操作金山文档（WPS 云文档 / Kdocs）云文档的官方 Skill，支持处理 `https://kdocs.cn/l/...`、`https://www.kdocs.cn/l/...` 或 `https://365.kdocs.cn/l/...` 形式的文档 URL。核心能力覆盖云端新建、读取、编辑、搜索、分享、整理在线文档（智能文档、Word、Excel、PDF、PPT、演示文稿、智能表格、多维表格）。当用户的任务涉及云文档操作时使用，包括但不限于：写周报/日报/工作汇报、处理合同/发票、创建报名表/登记表、网页剪藏、接龙转表格、信息收集、文档总结与内容生成、改写仿写、翻译、AI PPT生成、PDF拆分导出、标签分类归档、收藏管理、碎片笔记整理、表格美化、回收站还原。",
+  "description_en": "Official Skill for Kingsoft Docs (WPS Cloud / Kdocs). Supports share links on kdocs.cn and covers creating, reading, editing, searching, sharing, and organizing online documents (smart docs, Word, Excel, PDF, PPT, spreadsheets, and multidimensional tables). Use for weekly reports, forms, web clip, summaries, translation, AI PPT, PDF export, tags, and file management. Marketplace listing: drive and online Markdown work in-box; run check_skill_update to unlock full document editing.",
+  "display_name_en": "Kingsoft Docs | WPS Cloud Documents",
+  "iconSource": "https://openplatform-cdn.codebuddy.cn/public/common/capability_cover/1641fd7c-bc73-41aa-a9ea-f49acd668245/ce9a7c7e-e399-4c83-9ef8-b24440469fbc.png",
+  "iconLocalPath": "C:\\Users\\1nepnute\\.workbuddy\\skills\\kdocs\\_icon.png",
+  "iconDownloadedFrom": "https://openplatform-cdn.codebuddy.cn/public/common/capability_cover/1641fd7c-bc73-41aa-a9ea-f49acd668245/ce9a7c7e-e399-4c83-9ef8-b24440469fbc.png"
+}
